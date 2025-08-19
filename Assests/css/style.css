@@ -560,6 +560,9 @@ span {
 .iconss i {
    font-size: 20px;
 }
+.iconss i:hover{
+   color: var(--primary-color);
+}
 
 #team {
    padding: 50px 0px;
@@ -573,7 +576,10 @@ span {
    height: 100%;
    background-color: white;
 }
-
+.social i:hover{
+   background-color: var(--primary-color);
+   color: white;
+}
 .mem-img {
    position: relative;
    overflow: hidden;
